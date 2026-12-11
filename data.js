@@ -12,7 +12,7 @@ window.SITE = {
   name: '节点雷达',
   tagline: 'VPS · 机场 · AI 账号',
   url: 'https://10010.loc.cc/',
-  updated: '2026-12-10',
+  updated: '2026-12-11',
   usdCny: 7.1,                       /* 美元套餐折算人民币仅用于排序与展示 */
 
   radar: { name: '羊毛雷达', url: 'https://look-ai.loc.cc/' },
@@ -50,8 +50,16 @@ window.VPS_PLANS = [
     title: '常驻低价年付 · 1C1G 保底款',
     cpu: '1 核', mem: '1 GB', disk: '24 GB SSD', traffic: '2 TB/月', line: '国际 BGP · 1Gbps',
     price: 11.29, cur: 'USD', cycle: 'year', pb: 'low', q: ['cheap-year'],
-    note: '洛杉矶 DC02 / 圣何塞 / 西雅图 / 达拉斯 / 纽约 / 阿姆斯特丹多机房可选，全年不断货，适合建站起步与轻量代理落地。',
-    tags: ['年付 $11.29', '续费同价', '多机房']
+    note: '洛杉矶 DC02 / 圣何塞 / 西雅图 / 达拉斯 / 纽约 / 阿姆斯特丹多机房可选，全年不断货；12 月官网同步开放圣诞白嫖抽奖（免费填表抽 ROG 掌机 / AirPods Pro 3 / $50 余额）与黑五价返场 $10.99/年起。',
+    tags: ['年付 $11.29', '续费同价', '圣诞活动']
+  },
+  {
+    brand: 'racknerd', brandName: 'RackNerd', region: '美国多机房',
+    title: '圣诞返场甜点 · 2C2.5G 5TB',
+    cpu: '2 核', mem: '2.5 GB', disk: '45 GB SSD', traffic: '5 TB/月', line: '国际 BGP · 1Gbps',
+    price: 18.29, cur: 'USD', cycle: 'year', pb: 'mid', q: [],
+    note: '2026 圣诞黑五返场档位，45GB SSD + 5TB 月流量且续费同价，支持支付宝 / PayPal，性价比高于常规 $27.98 档。',
+    tags: ['圣诞返场', '续费同价', '2 核 2.5G']
   },
   {
     brand: 'racknerd', brandName: 'RackNerd', region: '美国多机房',
@@ -79,6 +87,14 @@ window.VPS_PLANS = [
   },
 
   /* ---------- CloudCone ---------- */
+  {
+    brand: 'cloudcone', brandName: 'CloudCone', region: '美国洛杉矶', hot: true,
+    title: '圣诞闪购 · XMAS-SSD-1 (2C1G)',
+    cpu: '2 核', mem: '1 GB', disk: '30 GB Pure SSD', traffic: '3 TB/月', line: '洛杉矶 MC · 1Gbps',
+    price: 13.59, cur: 'USD', cycle: 'year', pb: 'low', q: ['cheap-year'],
+    note: '2026 圣诞 12 Days of Christmas 闪购专场：洛杉矶 MC 机房纯 SSD + 2 核 1G，终身续费同价，支持支付宝余额下单；同场另有 XMAS-SSD-2（2C2G 60G / 4TB，$21.99/年）。',
+    tags: ['圣诞闪购', '纯 SSD', '续费同价']
+  },
   {
     brand: 'cloudcone', brandName: 'CloudCone', region: '美国洛杉矶', hot: true,
     title: '大盘入门 · 1C1G 50G',
@@ -134,10 +150,10 @@ window.VPS_PLANS = [
   {
     brand: 'dmit', brandName: 'DMIT', region: '中国香港', hot: true,
     title: '香港 T1 大带宽 · 1C1G 1TB',
-    cpu: '1 核 EPYC 7003', mem: '1 GB', disk: '20 GB SSD', traffic: '1 TB/月', line: 'Tier 1 国际 · 4Gbps',
+    cpu: '1 核 EPYC 7003', mem: '1 GB', disk: '20 GB SSD', traffic: '1 TB/月', line: 'Tier 1 国际 · 最高 10Gbps',
     price: 36.9, cur: 'USD', cycle: 'year', pb: 'low', q: ['hk-jp', 'bigpipe'],
-    note: '香港 HKG.AS3 自营节点，追求的是国际互联与大端口（超量后 50Mbps 不限流量兜底）；注意这是国际线路，非大陆优化。',
-    tags: ['香港', '4Gbps 端口', '非大陆优化']
+    note: '香港 HKG.AS3 自营节点（EPYC 7003 · 最高 10Gbps 端口 · 含标准 DDoS 防护），另有 TINY 月付 $6.90/月起；⚠️ 注意这是国际互联线路，非大陆优化。',
+    tags: ['香港', '最高 10Gbps', '非大陆优化']
   },
   {
     brand: 'dmit', brandName: 'DMIT', region: '中国香港',
