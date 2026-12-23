@@ -233,12 +233,15 @@
     var el = document.createElement('article');
     el.className = 'free-card reveal' + (f.top ? ' top' : '');
     el.setAttribute('data-search', (f.name + ' ' + f.desc + ' ' + (f.tag || '')).toLowerCase());
+    var isRadar = /look-ai\.loc\.cc/i.test(f.url || '');
+    var ctaText = isRadar ? '在羊毛雷达查看 →' : '前往官网领取 →';
+    var srcText = isRadar ? '实时同步' : '官网直达';
     el.innerHTML =
       '<div class="free-face" aria-hidden="true">' + esc(f.icon || '🎁') + '</div>' +
       '<div><h3>' + esc(f.name) + (f.tag ? '<span class="tag due">' + esc(f.tag) + '</span>' : '') + '</h3>' +
       '<p>' + esc(f.desc) + '</p></div>' +
-      '<div class="free-act"><a class="btn-buy" href="' + esc(f.url) + '" target="_blank" rel="noopener noreferrer">在羊毛雷达查看 →</a>' +
-      '<span class="tag src">实时同步</span></div>';
+      '<div class="free-act"><a class="btn-buy" href="' + esc(f.url) + '" target="_blank" rel="noopener noreferrer">' + ctaText + '</a>' +
+      '<span class="tag src">' + srcText + '</span></div>';
     $('free-box').appendChild(el);
   });
 

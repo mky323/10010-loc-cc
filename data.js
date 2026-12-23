@@ -12,7 +12,7 @@ window.SITE = {
   name: '节点雷达',
   tagline: 'VPS · 机场 · AI 账号',
   url: 'https://10010.loc.cc/',
-  updated: '2026-12-11',
+  updated: '2026-12-23',
   usdCny: 7.1,                       /* 美元套餐折算人民币仅用于排序与展示 */
 
   radar: { name: '羊毛雷达', url: 'https://look-ai.loc.cc/' },
@@ -451,18 +451,28 @@ window.AI_PRODUCTS = [
 window.FREE_PICKS = [
   {
     icon: '🖥', name: '免费主机与容器额度',
-    desc: 'Cloudflare Workers / Pages、Render、Koyeb 一类长期免费档与试用额度，适合先跑通再迁移。',
+    desc: 'Cloudflare Workers / Pages、Render、Koyeb 长期免费档；慈云数据免绑卡领 4 台云主机、MonkeyCode 注册开 Debian 12 免费机 + 在线 Agent，适合先跑通再迁移。',
     url: 'https://look-ai.loc.cc/', top: true, tag: '免费额度'
   },
   {
-    icon: '☁️', name: '慈云数据 · 免费领 4 台云服务器',
-    desc: '促销期注册即领、免绑卡免实名的免费云主机，适合挂机、练手与临时建站。',
-    url: 'https://look-ai.loc.cc/', tag: '免绑卡'
+    icon: '🌐', name: 'Gcore 免费 CDN · 1TB/月',
+    desc: '€0/月免绑卡：1TB 全球流量 + 10 亿次请求 + 1 万次图片优化，含免费 SSL、基础 DDoS 与 210+ 边缘节点，首域名送基础 WAF（50 万次/月）。注意源站与访客双边计流量，超量 €0.01/GB；适合做图床、下载站或备用 CDN（非代理节点）。',
+    url: 'https://gcore.com/cdn/free-content-delivery-network', top: true, tag: '免绑卡'
   },
   {
-    icon: '🟪', name: 'MonkeyCode · 免费云服务器 + 在线 Agent',
-    desc: '注册即开一台 Debian 12 免费机（可直接开终端），附带在线 Agent 开发环境。',
-    url: 'https://look-ai.loc.cc/', tag: '免绑卡'
+    icon: '🧭', name: 'Nomad · 1GB 免费 eSIM',
+    desc: '新户免卡领 1GB / 3 天：支持中国大陆漫游与国际出口；需挂海外 IP 在 App 内领取，领后 15 天内激活有效。',
+    url: 'https://www.getnomad.app/', tag: '免卡'
+  },
+  {
+    icon: '🛰', name: 'GigSky · 100MB 免费 eSIM',
+    desc: '免卡免实名领 100MB / 7 天：选中国区给 QR 二维码，手机或实体 eSIM 均可写入，可直接测漫游出口。',
+    url: 'https://www.gigsky.com/', tag: '免卡'
+  },
+  {
+    icon: '❄️', name: 'Eskimo · 250MB 全球 eSIM',
+    desc: '注册填官方兑换码 FREE250MB 送 250MB 流量，永久不过期，覆盖 126+ 国家。',
+    url: 'https://www.eskimo.travel/', tag: '兑换码'
   },
   {
     icon: '🎓', name: '学生认证与 .edu 邮箱',
